@@ -4,7 +4,7 @@
 
 **Atlas et atelier des phènes : perceptions subjectives dans tous les sens, à partir du Phosphénisme.**
 
-Version : 9.1.0 · Dernière mise à jour : 3 novembre 2026
+Version : 9.1.0 · Dernière mise à jour : 2026-11-22
 
 ## De quoi s'agit-il
 

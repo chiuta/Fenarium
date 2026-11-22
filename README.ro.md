@@ -4,7 +4,7 @@
 
 **Atlas și atelier al fenelor: percepții subiective în toate simțurile, pornind de la Fosfenism.**
 
-Versiune: 9.1.0 · Ultima actualizare: 3 noiembrie 2026
+Versiune: 9.1.0 · Ultima actualizare: 2026-11-22
 
 ## Ce este
 

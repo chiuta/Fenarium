@@ -4,7 +4,7 @@
 
 **Atlante e laboratorio dei fene: percezioni soggettive in tutti i sensi, a partire dal Fosfenismo.**
 
-Versione: 9.1.0 · Ultimo aggiornamento: 3 novembre 2026
+Versione: 9.1.0 · Ultimo aggiornamento: 2026-11-22
 
 ## Che cos'è
 
