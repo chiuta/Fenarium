@@ -4,7 +4,7 @@
 
 **Atlas and workshop of phenes: subjective perceptions across all senses, starting from Phosphenism.**
 
-Version: 9.1.0 · Last updated: 3 November 2026
+Version: 9.1.0 · Last updated: 2026-11-22
 
 ## What it is
 
