@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "fenarium",
   "name": "FENARIUM — atlas al fenelor",
-  "version": "9.1.10",
-  "updated": "2026-11-22",
+  "version": "9.1.11",
+  "updated": "2026-11-30",
   "description": "FENARIUM — offline, single-file atlas and workshop of phenes: subjective perceptions in all the senses, starting from Phosphenism. 8 languages, no tracking, no account.",
   "egress": [],
   "permissions": [
@@ -22,8 +22,8 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1843285,
-  "sha256": "1862b56e1672cefab4c3ae7726de19dcdfc213b56a3b5b6930623b7201f1f969",
+  "sizeBytes": 1865165,
+  "sha256": "1b004a0a917c937eac4c5825c219712bf9652d72bdd0b67b89db71bc6fd6f292",
   "csp": {
     "present": true,
     "directives": {
@@ -78,7 +78,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
