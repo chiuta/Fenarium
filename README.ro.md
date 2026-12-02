@@ -20,4 +20,4 @@ Material educativ, nu dispozitiv medical: nu diagnostichează, nu tratează, nu 
 
 ## Licență
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Independent: nu este afiliat cu fosfenismul.com sau Asociația Phoenix.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Independent: nu este afiliat cu fosfenismul.com sau Asociația Phoenix.

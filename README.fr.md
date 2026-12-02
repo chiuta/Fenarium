@@ -20,6 +20,6 @@ Matériel éducatif, pas un dispositif médical : il ne diagnostique, ne traite 
 
 ## Licence
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Indépendant : non affilié à fosfenismul.com ni à l'Asociația Phoenix.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Indépendant : non affilié à fosfenismul.com ni à l'Asociația Phoenix.
 
 <!-- traducere: fr=automat -->

@@ -20,6 +20,6 @@ Bildungsmaterial, kein Medizinprodukt: Es diagnostiziert, behandelt und verhinde
 
 ## Lizenz
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio). Unabhängig: nicht verbunden mit fosfenismul.com oder Asociația Phoenix.
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio). Unabhängig: nicht verbunden mit fosfenismul.com oder Asociația Phoenix.
 
 <!-- traducere: de=automat -->
