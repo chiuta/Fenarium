@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "fenarium",
   "name": "FENARIUM — atlas al fenelor",
-  "version": "9.1.11",
-  "updated": "2026-11-30",
-  "description": "FENARIUM — offline, single-file atlas and workshop of phenes: subjective perceptions in all the senses, starting from Phosphenism. 8 languages, no tracking, no account.",
+  "version": "9.1.12",
+  "updated": "2026-12-13",
+  "description": "FENARIUM — atlas și atelier offline al fenelor: percepții subiective în toate simțurile, pornind de la Fosfenism. 8 limbi, fără cont, fără urmărire.",
   "egress": [],
   "permissions": [
     "speechSynthesis",
@@ -22,8 +22,8 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1865214,
-  "sha256": "ef087d76786683661b095c1a6ad9753a4ce0f73fb6fbbf01ed23cd5a4cfd6e45",
+  "sizeBytes": 1866991,
+  "sha256": "564c45e05c5c1d086a3e69108854bc7dc1aed01eb87d16d04a1684c0b6d1d86f",
   "csp": {
     "present": true,
     "directives": {

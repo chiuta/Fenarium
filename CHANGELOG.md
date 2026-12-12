@@ -2,6 +2,11 @@
 
 Format: SemVer MAJOR.MINOR.PATCH. Date: AAAA-LL-ZZ. (Versiunile 8 și 9, fără număr de patch, sunt echivalentele 8.0.0 și 9.0.0.)
 
+## 9.1.12 — 2026-12-13
+
+- `fff-info`: suma SHA-256 din descriptorul de transparență recalculată (rămăsese în urmă după relicențiere)
+- SEO: `<title>` și descrierea mutate la începutul `<head>`, descrierea este acum în limba paginii (română); adăugate `canonical`, Open Graph/Twitter, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`
+
 ## 9.1.11 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
