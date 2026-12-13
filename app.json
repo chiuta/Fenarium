@@ -22,8 +22,8 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1866991,
-  "sha256": "564c45e05c5c1d086a3e69108854bc7dc1aed01eb87d16d04a1684c0b6d1d86f",
+  "sizeBytes": 1865971,
+  "sha256": "791a952a455a22274f9c106b6b7a0610862bd6d18168dfd2ff1d4966abd631ba",
   "csp": {
     "present": true,
     "directives": {
@@ -78,7 +78,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

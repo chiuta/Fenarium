@@ -14,6 +14,10 @@ FENARIUM is a single-file, offline HTML app: an atlas of subjective perceptions 
 
 Open index.html in any modern browser. No installation, no account, no tracking; data stays in your browser (localStorage). The language selector is in the top bar (English, Română, Français, Italiano, Español, Português, Deutsch, Magyar). Online: https://fenarium.chiuta.ro. The layout adapts to desktop (side menu), tablet and mobile (wrapping menu, no scrolling). Click the version label for the Transparency dialog (network, storage, `.fff.json` backup, sync between your devices). Since 9.1.0 the data keys are named `fenarium.*`; keys from earlier versions (`fenarium_*`) are copied automatically on first start and left untouched. The interface has 8 languages; translations other than Romanian are automatic and not reviewed by native speakers.
 
+## Journal
+
+Entries can be exported as .txt, .json or .csv (spreadsheet-safe) and imported from .json.
+
 ## Safety and limits
 
 Educational material, not a medical device: it does not diagnose, treat or prevent anything. Light exercises are not for people with photosensitive epilepsy; read the Safety section. Sources and limits are listed inside the app.

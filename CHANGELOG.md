@@ -2,6 +2,10 @@
 
 Format: SemVer MAJOR.MINOR.PATCH. Date: AAAA-LL-ZZ. (Versiunile 8 și 9, fără număr de patch, sunt echivalentele 8.0.0 și 9.0.0.)
 
+## Nepublicat
+
+Jurnal: buton nou «Exportă .csv» (UTF-8 cu BOM, antet fix, sortat după dată, celule citate; valorile care încep cu `=`, `+`, `-`, `@` primesc apostrof ca să nu fie interpretate drept formule în foile de calcul). Text tradus în cele 8 limbi (index 1185). Test: `tests/csv.test.mjs`.
+
 ## 9.1.12 — 2026-12-13
 
 - `fff-info`: suma SHA-256 din descriptorul de transparență recalculată (rămăsese în urmă după relicențiere)
