@@ -22,8 +22,8 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1866991,
-  "sha256": "564c45e05c5c1d086a3e69108854bc7dc1aed01eb87d16d04a1684c0b6d1d86f",
+  "sizeBytes": 1898108,
+  "sha256": "6a8b23c9e204378a4adbb3167b65903758a255620dcc0e84ac59a7ab15c49244",
   "csp": {
     "present": true,
     "directives": {
@@ -69,6 +69,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -78,7 +79,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -89,6 +90,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -97,5 +99,16 @@
       "bridge"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 55,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
