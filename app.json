@@ -22,14 +22,14 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1901044,
-  "sha256": "53d0d17106c05b7b4c1231e7cf24d7c30f2ba41cc8a4bd11a97a6cef6ad5df36",
+  "sizeBytes": 1903482,
+  "sha256": "548a42fa11849e6dd118b28b9e8cd3ffe47dc4d4a0ec80df42cfe426ca7c2a22",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "connect-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
