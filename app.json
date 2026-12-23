@@ -22,8 +22,8 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1903482,
-  "sha256": "548a42fa11849e6dd118b28b9e8cd3ffe47dc4d4a0ec80df42cfe426ca7c2a22",
+  "sizeBytes": 1903476,
+  "sha256": "5dae03c80624998a3dc24364ce64e1164c1f7c1ef015bbf04af4601a4ee03c78",
   "csp": {
     "present": true,
     "directives": {
