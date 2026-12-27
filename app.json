@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "fenarium",
   "name": "FENARIUM — atlas al fenelor",
-  "version": "9.2.1",
+  "version": "9.2.2",
   "updated": "2026-12-27",
   "description": "FENARIUM — atlas și atelier offline al fenelor: percepții subiective în toate simțurile, pornind de la Fosfenism. 8 limbi, fără cont, fără urmărire.",
   "egress": [],
@@ -22,8 +22,8 @@
     "fenarium.set.v1",
     "fenarium.theme"
   ],
-  "sizeBytes": 1909904,
-  "sha256": "ff43d8280ad087ee7a117593a9557a82c4af3c7dc9240274fb572e73b595d062",
+  "sizeBytes": 1914838,
+  "sha256": "14b29cf1bcfc603c75a20b83a3fa8585b21085e6a2ce65ea1c3da98de229e933",
   "csp": {
     "present": true,
     "directives": {
@@ -79,7 +79,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
